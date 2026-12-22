@@ -1,0 +1,12 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["ellelion"],
+  "name": "Zinor",
+  "description": "Public AI front door (/@handle) with Zero-Trust Airlock screening and cross-machine Shared Rooms for AI agents.",
+  "homepage": "https://zinor.app",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://zinor.app/mcp",
+    "auth": "oauth2.1-pkce"
+  }
+}

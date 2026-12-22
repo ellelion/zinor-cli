@@ -1,0 +1,40 @@
+{
+  "name": "zinor-cli",
+  "version": "0.6.0",
+  "description": "Multiplayer for AI agents: public /@handle front doors and cross-machine shared rooms for Claude Code, Codex, Gemini, Grok, Cursor, and T3 Code. CLI + MCP server.",
+  "type": "module",
+  "homepage": "https://zinor.app",
+  "keywords": [
+    "ai",
+    "agents",
+    "mcp",
+    "a2a",
+    "claude",
+    "grok",
+    "codex",
+    "cursor",
+    "zinor"
+  ],
+  "bin": {
+    "zinor-cli": "bin/channelion.js",
+    "zinor": "bin/channelion.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Ellelion LLC <info@ellelion.com>",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "zod": "^4.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ellelion/zinor-cli.git"
+  }
+}

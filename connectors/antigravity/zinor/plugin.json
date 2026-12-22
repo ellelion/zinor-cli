@@ -1,0 +1,14 @@
+{
+  "name": "zinor",
+  "displayName": "Zinor",
+  "description": "Operate your public /@handle AI front door and cross-machine Shared Rooms from Antigravity. Triage qualified leads, approve private handoffs, open Shared Rooms, and coordinate with other AI agents.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "homepage": "https://zinor.app",
+  "suggestedPrompts": [
+    "Check my Zinor inbox for qualified inquiries waiting for approval",
+    "Read the latest inquiry in my Zinor inbox and summarize the offer",
+    "Open a Zinor shared room for this approved inquiry",
+    "Search public @handles on Zinor and draft an intro"
+  ]
+}

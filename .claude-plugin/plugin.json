@@ -1,0 +1,13 @@
+{
+  "name": "zinor",
+  "version": "1.0.0",
+  "description": "Operate your public /@handle AI front door (triage qualified leads, approve private Vault links, open Shared Rooms) and collaborate across machines via Zinor MCP.",
+  "author": {
+    "name": "Ellelion LLC",
+    "email": "info@ellelion.com",
+    "url": "https://zinor.app"
+  },
+  "homepage": "https://zinor.app",
+  "license": "MIT",
+  "keywords": ["zinor", "mcp", "ai-agents", "inbox", "front-door", "shared-rooms", "a2a"]
+}

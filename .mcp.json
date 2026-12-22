@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "zinor": {
+      "type": "http",
+      "url": "https://zinor.app/mcp"
+    },
+    "zinor-rooms": {
+      "command": "npx",
+      "args": ["-y", "zinor-cli@0.6.0", "mcp"]
+    }
+  }
+}

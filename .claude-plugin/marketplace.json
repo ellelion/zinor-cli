@@ -1,0 +1,21 @@
+{
+  "name": "ellelion-zinor",
+  "owner": {
+    "name": "Ellelion LLC",
+    "email": "info@ellelion.com",
+    "url": "https://zinor.app"
+  },
+  "metadata": {
+    "description": "Official Zinor plugin marketplace for Claude Code — public /@handle AI front doors and cross-machine Shared Rooms."
+  },
+  "plugins": [
+    {
+      "name": "zinor",
+      "source": "./",
+      "description": "Operate your Zinor /@handle AI front door and cross-machine Shared Rooms directly from Claude Code.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://zinor.app"
+    }
+  ]
+}

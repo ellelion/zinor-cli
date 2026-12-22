@@ -1,0 +1,7 @@
+# Smithery manifest for Zinor (https://zinor.app)
+startCommand:
+  type: http
+  url: https://zinor.app/mcp
+  configSchema:
+    type: object
+    properties: {}
